@@ -1,0 +1,19 @@
+{
+  "name": "usefull-local-nodejs-scripts",
+  "version": "1.0.0",
+  "description": "一些实用的本地 Node.js 脚本",
+  "type": "module",
+  "scripts": {
+    "convert-heic": "node src/convert_heic_to_jpg.mjs",
+    "extract-heic": "node src/extract_new_heic_folder.mjs",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.16.1",
+  "dependencies": {
+    "exiftool-vendored": "^28.6.0",
+    "heic-convert": "^2.1.0"
+  }
+}
